@@ -25,7 +25,7 @@ Front-End BootCamp 11기 바닐라 프로젝트
 <img width="200px" src="https://github.com/user-attachments/assets/571553fa-0021-474c-aeed-5cfe66d7f862" />
 </td>
 <td>
-<img width="200px" src="https://i.namu.wiki/i/3sO8FpgK5jk2W8BxDp7oLwz7dyo_AYzptzK1DPK1wqtgTEeFxpVpvyE4_p5z08l6tItlPUBlxNRLuqX0DxLqwXJTtYubH4nDKRDs3Id7En_8qGnRNfpxQBfSrf1peVGEQ7BO9MO9OfNghgwGztlGAQ.webp" />
+<img width="200px" src="file:///Users/jiyoung/Downloads/gromit.jpeg" />
 </td>
 <td>
 <img width="200px" src="https://i.pinimg.com/originals/43/52/8d/43528d6ad1ec86d39b2b286bcd2d464f.jpg" />
