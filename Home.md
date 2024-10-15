@@ -22,7 +22,7 @@ Front-End BootCamp 11기 바닐라 프로젝트
 <tbody>
 <tr>
 <td>
-<img width="200px" src="https://i.namu.wiki/i/pdMrui2AsyKHVwxjn6u7Rp-BVAQd7oljaobvnnV_AAIxt-2laCBx6WWfpCx72CJ5MU6XJgw7dWgNgnVFibAi7GD5-CymiITFOuV2mRvP3ld9pINxtNoUQGG9T-YQEZfFbR2XmgUodrrVsQ-a1UHV1A.webp" />
+<img width="200px" src="https://github.com/user-attachments/assets/571553fa-0021-474c-aeed-5cfe66d7f862" />
 </td>
 <td>
 <img width="200px" src="https://i.namu.wiki/i/3sO8FpgK5jk2W8BxDp7oLwz7dyo_AYzptzK1DPK1wqtgTEeFxpVpvyE4_p5z08l6tItlPUBlxNRLuqX0DxLqwXJTtYubH4nDKRDs3Id7En_8qGnRNfpxQBfSrf1peVGEQ7BO9MO9OfNghgwGztlGAQ.webp" />
