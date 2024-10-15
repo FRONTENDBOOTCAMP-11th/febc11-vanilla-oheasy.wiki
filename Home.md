@@ -28,7 +28,7 @@ Front-End BootCamp 11기 바닐라 프로젝트
 <img width="200px" src="https://i.namu.wiki/i/3sO8FpgK5jk2W8BxDp7oLwz7dyo_AYzptzK1DPK1wqtgTEeFxpVpvyE4_p5z08l6tItlPUBlxNRLuqX0DxLqwXJTtYubH4nDKRDs3Id7En_8qGnRNfpxQBfSrf1peVGEQ7BO9MO9OfNghgwGztlGAQ.webp" />
 </td>
 <td>
-<img width="200px" src="https://i.namu.wiki/i/pdMrui2AsyKHVwxjn6u7Rp-BVAQd7oljaobvnnV_AAIxt-2laCBx6WWfpCx72CJ5MU6XJgw7dWgNgnVFibAi7GD5-CymiITFOuV2mRvP3ld9pINxtNoUQGG9T-YQEZfFbR2XmgUodrrVsQ-a1UHV1A.webp" />
+<img width="200px" src="https://i.pinimg.com/originals/43/52/8d/43528d6ad1ec86d39b2b286bcd2d464f.jpg" />
 </td>
 <td>
 <img width="200px" src="https://i.namu.wiki/i/3sO8FpgK5jk2W8BxDp7oLwz7dyo_AYzptzK1DPK1wqtgTEeFxpVpvyE4_p5z08l6tItlPUBlxNRLuqX0DxLqwXJTtYubH4nDKRDs3Id7En_8qGnRNfpxQBfSrf1peVGEQ7BO9MO9OfNghgwGztlGAQ.webp" />
