@@ -37,6 +37,13 @@ Front-End BootCamp 11기 바닐라 프로젝트
 </tbody>
 </table>
 
+## 역할 분담
+
+오동환 - 제품 상세 (details)
+이지영 - 상품 리스트 (products)
+이희연 - 로그인 & 회원가입 (auth), 메인 홈 (home)
+지승현 - 장바구니 (bag)
+
 ## 참고 자료
 
 - [프로젝트 가이드](https://github.com/uzoolove/febc11-vanilla-ins/tree/main?tab=readme-ov-file#frontend-bootcamp-11%EA%B8%B0-%EB%B0%94%EB%8B%90%EB%9D%BC-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B0%80%EC%9D%B4%EB%93%9C)
