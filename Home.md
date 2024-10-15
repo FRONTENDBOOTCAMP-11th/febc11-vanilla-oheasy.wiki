@@ -39,10 +39,10 @@ Front-End BootCamp 11기 바닐라 프로젝트
 
 ## 역할 분담
 
-오동환 - 제품 상세 (details)
-이지영 - 상품 리스트 (products)
-이희연 - 로그인 & 회원가입 (auth), 메인 홈 (home)
-지승현 - 장바구니 (bag)
+오동환 - 제품 상세 (details)  
+이지영 - 상품 리스트 (products)  
+이희연 - 로그인 & 회원가입 (auth), 메인 홈 (home)  
+지승현 - 장바구니 (bag)  
 
 ## 참고 자료
 
