@@ -25,7 +25,7 @@ Front-End BootCamp 11기 바닐라 프로젝트
 <img width="200px" src="https://github.com/user-attachments/assets/571553fa-0021-474c-aeed-5cfe66d7f862" />
 </td>
 <td>
-<img width="200px" src="https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMTA5MjNfMTY4%2FMDAxNjMyMzMyOTcwMzc4.gND-wTZgnIdWCHOYdGud-Zk5YeXzY_fUY9e2KYzLB_sg.9PfzI6Qtzp0tZt4R0KUT2iM4dv5y9cijb-zxqgIAzwQg.JPEG.zotmfwjddms%2FIMG_0207.JPG&type=sc960_832" />
+<img width="200px" src="https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzAyMDhfMTIx%2FMDAxNjc1ODQ0NDEzMzA4._RMrzt45_aCvhldRcTJs6XvQqNXB83IFKGJNk1e77-8g.WPtiMxqC8yv64G12bSG8nxOFB6hg8eNEXZKLq6tudyog.JPEG.jjmmjj04%2FIMG_1103.JPG&type=sc960_832" />
 </td>
 <td>
 <img width="200px" src="https://i.pinimg.com/originals/43/52/8d/43528d6ad1ec86d39b2b286bcd2d464f.jpg" />
