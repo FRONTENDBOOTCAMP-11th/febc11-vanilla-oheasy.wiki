@@ -37,5 +37,13 @@ Front-End BootCamp 11기 바닐라 프로젝트
 </tbody>
 </table>
 
+## 참고 자료
+
+- [프로젝트 가이드](https://github.com/uzoolove/febc11-vanilla-ins/tree/main?tab=readme-ov-file#frontend-bootcamp-11%EA%B8%B0-%EB%B0%94%EB%8B%90%EB%9D%BC-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B0%80%EC%9D%B4%EB%93%9C)
+
+- [피그마 시안 (나이키)](https://www.figma.com/design/XgUChcIFERXfRu73G74vIX/%EB%82%98%EC%9D%B4%ED%82%A4-(Copy)?node-id=0-1&node-type=canvas&t=HPXHEAHM1juBDMeW-0)
+
+- [노션 페이지](https://www.notion.so/5-0d25b0a718f34f4e8ffad0baef12722e)
+
 ## 데일리 스크럼
 ### 2024.10.15일
