@@ -1,3 +1,6 @@
+## [Home](https://github.com/FRONTENDBOOTCAMP-11th/febc11-vanilla-oheasy/wiki)
+
+## Progress
 <details>
 <summary>📢 데일리 스크럼</summary>
 <ul>
@@ -9,7 +12,6 @@
 </li>
 </ul>
 </details>
-
 <details>
 <summary>🏃‍♀️‍➡️ 주간 스프린트 회의</summary>
 <ul>
