@@ -111,15 +111,15 @@ customElements.define('header-mobile', HeaderMobile);
 
 사용할 컴포넌트의 스타일과 마크업을 innerHTML로 지정해줍니다.
 
-컴포넌트의 내부 구조, 스타일, 동작은 DOM과 분리되어 Shadow DOM 내부에서만 적용됩니다. (캡슐화)
+컴포넌트의 내부 구조, 스타일, 동작은 DOM과 분리되어 shadow DOM 내부에서만 적용됩니다. (캡슐화)
 
-그리고 완성된 Shadow DOM은 target node에 붙여집니다.
+완성된 shadow DOM은 shadow host에 붙여집니다.
 
 ![image](https://github.com/user-attachments/assets/4fc38f00-2fc5-4718-becb-48cf24117041)
 
 [Shadow DOM](https://developer.mozilla.org/ko/docs/Web/API/Web_components/Using_shadow_DOM)
 
-그리고 customElements.define() 메서드로 클래스를 커스텀 요소로 등록 후 사용합니다
+마지막으로 customElements.define() 메서드로 클래스를 커스텀 요소로 등록 후 페이지에서 사용합니다
 
 ![image](https://github.com/user-attachments/assets/eb8c7bc0-5fec-4382-8ebf-1d3866c57bd3)
 
