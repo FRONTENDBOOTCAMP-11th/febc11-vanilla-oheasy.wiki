@@ -9,3 +9,15 @@
 </li>
 </ul>
 </details>
+
+<details>
+<summary>🏃‍♀️‍➡️ 주간 스프린트 회의</summary>
+<ul>
+</ul>
+</details>
+
+<details>
+<summary>🤔 주간 스프린트 회고</summary>
+<ul>
+</ul>
+</details>
