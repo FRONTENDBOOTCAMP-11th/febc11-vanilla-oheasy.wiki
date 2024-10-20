@@ -50,7 +50,7 @@ header-iframe.html이 잘 불러와진 것 처럼 보이지만
 
 그 외에도 iframe 태그는 해커들에 의해 악용되어 웹페이지를 수정하거나, 사람들을 속이는 용도로 사용될 수 있습니다.
 
-따라서 MDN과 같은 특정 사이트에서는 <iframe>안에 웹 주소를 포함하지 못하도록 설정하기도 합니다. 
+따라서 MDN과 같은 사이트에서는 <iframe>안에 웹 주소를 포함하지 못하도록 막기도 합니다. 
 
 [보안문제](https://developer.mozilla.org/ko/docs/Learn/HTML/Multimedia_and_embedding/Other_embedding_technologies#%EB%B3%B4%EC%95%88_%EB%AC%B8%EC%A0%9C)
 
