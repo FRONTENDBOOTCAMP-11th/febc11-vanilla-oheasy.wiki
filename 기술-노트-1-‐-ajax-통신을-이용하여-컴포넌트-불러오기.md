@@ -51,3 +51,62 @@ header-iframe.html이 잘 불러와진 것 처럼 보이지만
 [보안문제](https://developer.mozilla.org/ko/docs/Learn/HTML/Multimedia_and_embedding/Other_embedding_technologies#%EB%B3%B4%EC%95%88_%EB%AC%B8%EC%A0%9C)
 
 ### 2. 웹 컴포넌트 사용
+
+#### 설명
+
+웹 컴포넌트는 HTMLElement를 상속받는 클래스에 Shadow DOM, HTML 템플릿을 이용하여
+
+캡슐화된 기능을 갖춘 다용도의 커스텀 엘리먼트를 생성하는 기술입니다.
+
+[웹 컴포넌트](https://developer.mozilla.org/ko/docs/Web/API/Web_components)
+
+#### 사용 예시
+
+```js
+class HeaderMobile extends HTMLElement {
+  constructor() {
+    super();
+    this.attachShadow({ mode: 'open' });
+    this.shadowRoot.innerHTML = `
+          <style>
+              .header {
+                  display: flex;
+                  justify-content: space-between;
+                  align-items: center;
+                  padding-left: 14px;
+                  padding-right: 24px;
+              }
+  
+              .header-controls {
+                  display: flex;
+                  gap: 4px;
+              }
+  
+              .header-controls img {
+                  padding: 6px;
+              }
+          </style>
+  
+          <header class="header">
+              <img src="./icons/logo.svg" alt="nike logo" />
+              <div class="header-controls">
+                  <img src="../../assets/icons/search.svg" alt="search" />
+                  <img src="../../assets/icons/user.svg" alt="user" />
+                  <img src="../../assets/icons/bag.svg" alt="bag" />
+                  <img src="../../assets/icons/menu.svg" alt="menu" />
+              </div>
+          </header>
+        `;
+  }
+}
+
+customElements.define('header-mobile', HeaderMobile);
+```
+
+먼저 클래스 내부에서 Element.attachShadow() 메소드를 사용해 추가된 shadow DOM에
+
+사용할 컴포넌트의 스타일과 마크업을 innerHTML로 지정해줍니다.
+
+ 
+
+![image](https://github.com/user-attachments/assets/eb8c7bc0-5fec-4382-8ebf-1d3866c57bd3)
