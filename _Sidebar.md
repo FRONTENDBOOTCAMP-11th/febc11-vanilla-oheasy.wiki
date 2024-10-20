@@ -1,5 +1,4 @@
 ## [Home](https://github.com/FRONTENDBOOTCAMP-11th/febc11-vanilla-oheasy/wiki)
-
 ## Progress
 <details>
 <summary>📢 데일리 스크럼</summary>
