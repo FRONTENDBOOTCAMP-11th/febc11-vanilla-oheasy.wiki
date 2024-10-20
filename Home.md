@@ -6,16 +6,16 @@ Front-End BootCamp 11기 바닐라 프로젝트
 <thead>
 <tr>
 <th>
-[오동환](https://github.com/iamodh)
+<a href="https://github.com/iamodh">오동환</a>
 </th>
 <th>
-[이지영](https://github.com/jyungx2)
+<a href="https://github.com/jyungx2">이지영</a>
 </th>
 <th>
-[이희연](https://github.com/yeon1ee)
+<a href="https://github.com/yeon1ee">이희연</a>
 </th>
 <th>
-[지승현](https://github.com/shakethecarrot12)
+<a href="https://github.com/shakethecarrot12">지승현</a>
 </th>
 </tr>
 </thead>
