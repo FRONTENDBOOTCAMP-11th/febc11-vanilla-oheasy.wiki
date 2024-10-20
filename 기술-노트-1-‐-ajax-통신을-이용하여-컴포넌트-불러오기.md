@@ -120,3 +120,8 @@ customElements.define('header-mobile', HeaderMobile);
 그리고 customElements.define() 메서드로 클래스를 커스텀 요소로 등록 후 사용합니다
 
 ![image](https://github.com/user-attachments/assets/eb8c7bc0-5fec-4382-8ebf-1d3866c57bd3)
+
+적용이 잘 되긴 하지만 커스텀 요소를 사용한 페이지에서 클래스 내부에 데이터 값(font-weight, height 등)을 전달하려면 
+추가적인 코드가 필요합니다.
+
+또한 태그 내부 컨텐츠를 기존 방식대로 사용하려면 slot 태그에 대해 더 공부해야했기 때문에 사용을 보류하였습니다.
