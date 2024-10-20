@@ -53,7 +53,7 @@ Front-End BootCamp 11기 바닐라 프로젝트
 - [노션 페이지](https://www.notion.so/5-0d25b0a718f34f4e8ffad0baef12722e)
 
 ## 데일리 스크럼
-
+### 10월
 <table role="table">
 <thead>
 <tr>
@@ -70,55 +70,46 @@ Front-End BootCamp 11기 바닐라 프로젝트
 <tr>
 <td align="center"></td>
 <td align="center"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="center"></td>
 <td align="center">1</td>
-</tr>
-<tr>
 <td align="center">2</td>
 <td align="center">3</td>
 <td align="center">4</td>
 <td align="center">5</td>
+</tr>
+<tr>
 <td align="center">6</td>
-<td align="center"><a href="https://github.com/Devfolio-team/Devfolio-Client/wiki/2021%EB%85%84-5%EC%9B%94-7%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98">7</a></td>
+<td align="center">7</td>
 <td align="center">8</td>
-</tr>
-<tr>
 <td align="center">9</td>
-<td align="center"><a href="https://github.com/Devfolio-team/Devfolio-Client/wiki/2021%EB%85%84-5%EC%9B%94-10%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98">10</a></td>
-<td align="center"><a href="https://github.com/Devfolio-team/Devfolio-Client/wiki/21%EB%85%84-05%EC%9B%94-11%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98">11</a></td>
-<td align="center"><a href="https://github.com/Devfolio-team/Devfolio-Client/wiki/21%EB%85%84-05%EC%9B%94-12%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98">12</a></td>
-<td align="center"><a href="https://github.com/Devfolio-team/Devfolio-Client/wiki/2021%EB%85%84-5%EC%9B%94-13%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98">13</a></td>
-<td align="center"><a href="https://github.com/Devfolio-team/Devfolio-Client/wiki/21%EB%85%84-05%EC%9B%94-14%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98">14</a></td>
-<td align="center">15</td>
+<td align="center">10</td>
+<td align="center">11</td>
+<td align="center">12</td>
 </tr>
 <tr>
+<td align="center">13</td>
+<td align="center">14</td>
+<td align="center">15</td>
 <td align="center">16</td>
-<td align="center"><a href="https://github.com/Devfolio-team/Devfolio-Client/wiki/21%EB%85%84-05%EC%9B%94-17%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98">17</a></td>
-<td align="center"><a href="https://github.com/Devfolio-team/Devfolio-Client/wiki/21%EB%85%84-05%EC%9B%94-18%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98">18</a></td>
-<td align="center"><a href="https://github.com/Devfolio-team/Devfolio-Client/wiki/21%EB%85%84-05%EC%9B%94-19%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98">19</a></td>
-<td align="center"><a href="https://github.com/Devfolio-team/Devfolio-Client/wiki/21%EB%85%84-05%EC%9B%94-20%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98">20</a></td>
-<td align="center"><a href="https://github.com/Devfolio-team/Devfolio-Client/wiki/21%EB%85%84-05%EC%9B%94-21%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98">21</a></td>
+<td align="center">17</td>
+<td align="center">18</td>
+<td align="center">19</td>
+</tr>
+<tr>
+<td align="center">20</td>
+<td align="center">21</td>
 <td align="center">22</td>
+<td align="center">23</td>
+<td align="center">24</td>
+<td align="center">25</td>
+<td align="center">26</td>
 </tr>
 <tr>
 <td align="center">23</td>
-<td align="center"><a href="https://github.com/Devfolio-team/Devfolio-Client/wiki/21%EB%85%84-05%EC%9B%94-24%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98">24</a></td>
-<td align="center"><a href="https://github.com/Devfolio-team/Devfolio-Client/wiki/21%EB%85%84-05%EC%9B%94-25%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98">25</a></td>
-<td align="center"><a href="https://github.com/Devfolio-team/Devfolio-Client/wiki/21%EB%85%84-05%EC%9B%94-26%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98">26</a></td>
-<td align="center"><a href="https://github.com/Devfolio-team/Devfolio-Client/wiki/21%EB%85%84-05%EC%9B%94-27%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98">27</a></td>
-<td align="center"><a href="https://github.com/Devfolio-team/Devfolio-Client/wiki/21%EB%85%84-05%EC%9B%94-28%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98">28</a></td>
+<td align="center">27</td>
+<td align="center">28</td>
 <td align="center">29</td>
-</tr>
-<tr>
 <td align="center">30</td>
 <td align="center">31</td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="center"></td>
 <td align="center"></td>
 </tr>
 </tbody>
