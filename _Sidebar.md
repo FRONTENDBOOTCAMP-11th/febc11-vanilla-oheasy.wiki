@@ -22,3 +22,13 @@
 <ul>
 </ul>
 </details>
+
+## Notes
+<details>
+<summary>🔧 기술 노트</summary>
+<ul>
+<li>
+<a href="https://github.com/FRONTENDBOOTCAMP-11th/febc11-vanilla-oheasy/wiki/%EA%B8%B0%EC%88%A0-%EB%85%B8%ED%8A%B8-1-%E2%80%90-ajax-%ED%86%B5%EC%8B%A0%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%98%EC%97%AC-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0">Ajax 통신을 이용하여 컴포넌트 불러오기</a>
+</li>
+</ul>
+</details>
