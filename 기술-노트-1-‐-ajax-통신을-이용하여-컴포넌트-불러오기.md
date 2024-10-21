@@ -37,9 +37,13 @@ loadHTML('/src/components/header-mobile.html', function (response) {
 });
 ```
 
-loadHTML 함수에 매개변수로 컴포넌트로 사용할 html 파일과, 응답 받은 내용을 DOM 노드의 innerHTML로 교체하는 함수를 줍니다.
+loadHTML 함수에 매개변수로 컴포넌트로 사용할 html 파일과, 
 
-  
+컴포넌트가 사용될 페이지에서 DOM 노드(header-box)의 innerHTML을 응답받은 내용으로 교체하는 함수를 줍니다.
+
+> header-box에 header의 높이만큼 min-height을 주어 header가 불러와지지 않았을 때에도 placeholder가 유지되도록 합니다..
+
+![image](https://github.com/user-attachments/assets/0ec92069-a811-47bb-a16b-b2c2d6632925)
 
 ## 조사했지만 사용하지 않은 방법들
 
