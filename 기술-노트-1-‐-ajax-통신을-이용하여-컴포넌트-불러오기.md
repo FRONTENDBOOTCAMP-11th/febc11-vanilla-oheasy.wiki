@@ -10,7 +10,36 @@
 
 ## Ajax 통신으로 컴포넌트 불러오기
 
-(수정중...)
+Ajax를 사용해 서버와 통신하는 것처럼, html 파일에 get 요청을 보내 html 파일 내용을 응답받을 수 있습니다.
+
+```js
+// get method로 url의 responseText를 받아온 후 callback 함수를 실행하는 함수
+function loadHTML(url, callback) {
+  const xhr = new XMLHttpRequest();
+  xhr.open('GET', url, true);
+  xhr.onload = function () {
+    callback(xhr.responseText);
+  };
+  xhr.send();
+}
+
+export { loadHTML };
+```
+
+우선 url로 get 요청을 보낸 결과를 callback 함수에 실행하는 함수 loadHTML이 필요합니다.
+
+```js
+import { loadHTML } from '../utils/loadHTML.js';
+
+// html 컴포넌트 파일을 불러와 콜백함수를 실행
+loadHTML('/src/components/header-mobile.html', function (response) {
+  document.getElementById('header-box').innerHTML = response;
+});
+```
+
+loadHTML 함수에 매개변수로 컴포넌트로 사용할 html 파일과, 응답 받은 내용을 DOM 노드의 innerHTML로 교체하는 함수를 줍니다.
+
+  
 
 ## 조사했지만 사용하지 않은 방법들
 
