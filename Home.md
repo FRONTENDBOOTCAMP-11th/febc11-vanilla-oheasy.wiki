@@ -98,8 +98,8 @@ Front-End BootCamp 11기 바닐라 프로젝트
 <td align="center">20</td>
 <td align="center"><a href="https://github.com/FRONTENDBOOTCAMP-11th/febc11-vanilla-oheasy/wiki/2024%E2%80%9010%E2%80%9021-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">21</a></td>
 <td align="center"><a href="https://github.com/FRONTENDBOOTCAMP-11th/febc11-vanilla-oheasy/wiki/2024%E2%80%9010%E2%80%9022-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">22</a></td>
-<td align="center">23</td>
-<td align="center">24</td>
+<td align="center"><a href="#" title="스프린트 회고로 대체">23</a></td>
+<td align="center"><a href="https://github.com/FRONTENDBOOTCAMP-11th/febc11-vanilla-oheasy/wiki/2024%E2%80%9010%E2%80%9024-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">24</a></td>
 <td align="center">25</td>
 <td align="center">26</td>
 </tr>
