@@ -28,7 +28,7 @@
 <a href="https://github.com/FRONTENDBOOTCAMP-11th/febc11-vanilla-oheasy/wiki/2024%E2%80%9010%E2%80%9024-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">2024-10-24-목요일</a>
 </li>
 <li>
-<a href="https://github.com/FRONTENDBOOTCAMP-11th/febc11-vanilla-oheasy/wiki/2024%E2%80%9010%E2%80%9028-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC/_edit">2024-10-28-월요일</a>
+<a href="https://github.com/FRONTENDBOOTCAMP-11th/febc11-vanilla-oheasy/wiki/2024%E2%80%9010%E2%80%9028-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">2024-10-28-월요일</a>
 </li>
 </ul>
 </details>
