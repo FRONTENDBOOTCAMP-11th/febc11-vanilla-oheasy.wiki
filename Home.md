@@ -105,8 +105,8 @@ Front-End BootCamp 11기 바닐라 프로젝트
 </tr>
 <tr>
 <td align="center">27</td>
-<td align="center">28</td>
-<td align="center">29</td>
+<td align="center"><a href="https://github.com/FRONTENDBOOTCAMP-11th/febc11-vanilla-oheasy/wiki/2024%E2%80%9010%E2%80%9028-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">28</a></td>
+<td align="center"><a href="https://github.com/FRONTENDBOOTCAMP-11th/febc11-vanilla-oheasy/wiki/2024%E2%80%9010%E2%80%9029-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">29</a></td>
 <td align="center">30</td>
 <td align="center">31</td>
 <td align="center"></td>
