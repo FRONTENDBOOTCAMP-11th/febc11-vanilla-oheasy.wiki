@@ -110,6 +110,8 @@ Front-End BootCamp 11기 바닐라 프로젝트
 <td align="center">30</td>
 <td align="center">31</td>
 <td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
 </tr>
 </tbody>
 </table>
