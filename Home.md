@@ -104,7 +104,6 @@ Front-End BootCamp 11기 바닐라 프로젝트
 <td align="center">26</td>
 </tr>
 <tr>
-<td align="center">23</td>
 <td align="center">27</td>
 <td align="center">28</td>
 <td align="center">29</td>
