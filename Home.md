@@ -89,7 +89,7 @@ Front-End BootCamp 11기 바닐라 프로젝트
 <td align="center">13</td>
 <td align="center"><a href="https://github.com/FRONTENDBOOTCAMP-11th/febc11-vanilla-oheasy/wiki/2024%E2%80%9010%E2%80%9014-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">14</a></td>
 <td align="center"><a href="https://github.com/FRONTENDBOOTCAMP-11th/febc11-vanilla-oheasy/wiki/2024%E2%80%9010%E2%80%9015-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">15</a></td>
-<td align="center"><a href="https://github.com/FRONTENDBOOTCAMP-11th/febc11-vanilla-oheasy/wiki/2024%E2%80%9010%E2%80%9016-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC>16</a></td>
+<td align="center"><a href="https://github.com/FRONTENDBOOTCAMP-11th/febc11-vanilla-oheasy/wiki/2024%E2%80%9010%E2%80%9016-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">16</a></td>
 <td align="center"><a href="https://github.com/FRONTENDBOOTCAMP-11th/febc11-vanilla-oheasy/wiki/2024%E2%80%9010%E2%80%9017-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">17</a></td>
 <td align="center"><a href="https://github.com/FRONTENDBOOTCAMP-11th/febc11-vanilla-oheasy/wiki/2024%E2%80%9010%E2%80%9018-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">18</a></td>
 <td align="center">19</td>
