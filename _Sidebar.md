@@ -59,5 +59,8 @@
 <li>
 <a href="https://github.com/FRONTENDBOOTCAMP-11th/febc11-vanilla-oheasy/wiki/%EA%B8%B0%EC%88%A0-%EB%85%B8%ED%8A%B8-1-%E2%80%90-ajax-%ED%86%B5%EC%8B%A0%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%98%EC%97%AC-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0">Ajax 통신을 이용하여 컴포넌트 불러오기</a>
 </li>
+<li>
+<a href="https://github.com/FRONTENDBOOTCAMP-11th/febc11-vanilla-oheasy/wiki/%F0%9F%96%BC%EF%B8%8F-vite%EB%A1%9C-%EB%B0%B0%ED%8F%AC%EC%8B%9C,-%EC%9D%B4%EB%AF%B8%EC%A7%80-%ED%8C%8C%EC%9D%BC-%EA%B4%80%EB%A6%AC%EB%B2%95">🖼️ vite로 배포시, 이미지 파일 관리법</a>
+</li>
 </ul>
 </details>
